@@ -108,8 +108,3 @@ h3 { font-size: 17px; margin-bottom: 6px; }
 .quiz-options button.wrong { background: #fde0d6; border-color: #c4502b; }
 
 footer { padding-top: 10px; padding-bottom: 36px; color: var(--muted); font-size: 14px; }
-
-/* 6. 휴대폰 화면 */
-@media (max-width: 600px) {
-  .two-col, .quiz-options { grid-template-columns: 1fr; }
-}
